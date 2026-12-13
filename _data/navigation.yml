@@ -15,8 +15,8 @@ main:
   #- title: "Portfolio"
   #  url: /portfolio/
         
-  - title: "CV"
-    url: http://zhangshiyu271.github.io/files/CV_zhangshiyu.pdf
+  #- title: "CV"
+  #  url: http://zhangshiyu271.github.io/files/CV_zhangshiyu.pdf
     
   - title: "Blog"
     url: /blog/
